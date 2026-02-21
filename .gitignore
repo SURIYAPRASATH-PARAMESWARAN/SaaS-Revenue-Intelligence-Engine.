@@ -1,0 +1,41 @@
+# ===== ENV / VENV =====
+.venv/
+env/
+.env
+
+# ===== RAW & PROCESSED DATA (NEVER COMMIT) =====
+data/raw/
+data/processed/
+*.csv
+*.parquet
+*.zip
+
+# ===== MODEL / PIPELINE OUTPUTS =====
+outputs/
+models/
+artifacts/
+
+# ===== KEEP REPORTS (EXPLICIT ALLOW) =====
+!reports/
+!reports/**
+!outputs/figures/
+!outputs/figures/**
+!outputs/tables/
+!outputs/tables/**
+
+# ===== NOTEBOOK JUNK =====
+.ipynb_checkpoints/
+
+# ===== PYTHON JUNK =====
+__pycache__/
+*.pyc
+*.pyo
+
+# ===== TEST / CACHE =====
+.pytest_cache/
+.mypy_cache/
+
+# ===== IDE / OS =====
+.vscode/
+.DS_Store
+Thumbs.db
